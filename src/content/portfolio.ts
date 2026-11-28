@@ -76,20 +76,11 @@ export const research: ResearchItem[] = [
   {
     kind: "Publication",
     title: "Compact and Explainable Multi-Class Cyber-Attack Detection: A Comparative Evaluation of Ensemble and Deep Learning Models",
-    status: "Accepted",
+    status: "Under Review",
     year: "2026",
     authorship: "Third Author",
-    venue: "ICCIT 2026 — as stated in the current CV draft",
+    venue: "Conference submission — publication details to be updated when confirmed",
     abstract: "Comparative research on explainable multi-class cyber-attack detection using ensemble and deep learning approaches.",
-  },
-  {
-    kind: "Publication",
-    title: "Binary Detection of National Load-Shedding Events in Bangladesh Using Subnational Electricity Demand–Supply Indicators",
-    status: "Accepted",
-    year: "2026",
-    authorship: "Author position to be confirmed",
-    venue: "ICCIT 2026 — as stated in the current CV draft",
-    abstract: "Investigates national load-shedding event detection using subnational electricity demand and supply indicators.",
   },
   {
     kind: "Ongoing Research",
@@ -107,7 +98,7 @@ export const research: ResearchItem[] = [
   },
   {
     kind: "Ongoing Research",
-    title: "Degradation-Aware CCTV Object Detection — Keep, Fix, Resize or Tile?",
+    title: "Severity Is Not Susceptibility: Degradation-Conditioned Prediction of Vehicle Detection Failures in Fixed Traffic Cameras",
     status: "Ongoing",
     abstract: "Undergraduate thesis investigating adaptive selection of image restoration and inference configurations to improve object detection in degraded CCTV surveillance conditions.",
   },
@@ -116,7 +107,7 @@ export const research: ResearchItem[] = [
     title: "PawSight — Few-Shot Canine Eye Disease Classification",
     status: "Ongoing",
     year: "2026",
-    abstract: "Few-shot classification research using prototype learning on ResNet-18 embeddings. Presented at the AIUB Interdisciplinary Research Poster Competition 2026 Grand Finale.",
+    abstract: "Few-shot classification research using prototype learning on ResNet-18 embeddings. The team was selected for Round 2 of the AIUB Interdisciplinary Research Poster Competition 2026.",
   },
   {
     kind: "Ongoing Research",
