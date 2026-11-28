@@ -1,43 +1,63 @@
 [
   {
     "title": "Regional Load-Shedding Severity Classification",
-    "description": "A research-oriented machine learning project classifying regional load-shedding severity in Bangladesh using supply-side constraints.",
+    "description": "Explainable machine-learning project classifying regional load-shedding severity in Bangladesh using electricity supply-side constraints.",
     "category": "ml",
-    "repo": "https://github.com/Musfiq53062/Regional-Load-Shedding-Severity-Classification-Using-Supply-Side-Constraints-in-Bangladesh",
-    "tags": ["Machine Learning", "Classification"]
+    "repo": "https://github.com/Musfiq53062/Load-Shedding-Severity-Classification",
+    "tags": ["Python", "Machine Learning", "Classification", "Explainable AI"]
   },
   {
-    "title": "Smart Door Lock — Bitwise Authentication",
-    "description": "A digital logic design using a 5-bit PIN, a limited-attempt mechanism and motion detection, built from comparators, flip-flops and logic gates.",
+    "title": "PawSight — Few-Shot Canine Eye Disease Classification",
+    "description": "Research prototype using prototype learning on ResNet-18 embeddings for few-shot classification. Presented at the AIUB IRPC 2026 Grand Finale.",
+    "category": "ml",
+    "note": "Research project; no public repository link supplied."
+  },
+  {
+    "title": "Pharmacy Management System",
+    "description": "C# and .NET software-development project.",
+    "category": "software",
+    "repo": "https://github.com/Musfiq53062/Pharmacy_Management_System_CSharp",
+    "tags": ["C#", ".NET"]
+  },
+  {
+    "title": "Smart Door Lock Using Bitwise Authentication",
+    "description": "Digital logic design project involving bitwise PIN authentication, comparators, flip-flops, logic gates, and motion detection.",
     "category": "software",
     "repo": "https://github.com/Musfiq53062/SmartDoorLockUsingBitwiseAuthentication",
     "tags": ["Digital Logic", "Comparators", "Flip-Flops"]
   },
   {
-    "title": "Pharmacy Management System",
-    "description": "A pharmacy management application written in C#. Details coming soon.",
+    "title": "E-Store — Web Technology Group Project",
+    "description": "Collaborative web-technology application developed as part of a student team.",
     "category": "software",
-    "repo": "https://github.com/Musfiq53062/Pharmacy_Management_System_CSharp",
-    "tags": ["C#"]
+    "repo": "https://github.com/BorobhaiRion/Webtech-Group-4",
+    "tags": ["Web Development", "Team Project"]
   },
   {
-    "title": "Web Technologies — Spring 25-26",
-    "description": "Coursework repository for the Web Technologies course.",
-    "category": "coursework",
-    "repo": "https://github.com/Musfiq53062/WTechSpring_25-26",
-    "note": "Coursework"
+    "title": "Profile / CMS Management System",
+    "description": "Content-management and profile-management software project; development status should be treated as ongoing.",
+    "category": "software",
+    "repo": "https://github.com/musfiqurrahmanse-hash/CMS",
+    "note": "Ongoing development"
   },
   {
-    "title": ".NET Labs",
-    "description": "Lab exercises and coursework for .NET.",
+    "title": ".NET Laboratory Projects",
+    "description": "Programming and application-development laboratory work using the .NET ecosystem.",
     "category": "coursework",
     "repo": "https://github.com/Musfiq53062/dotnet_lab",
     "tags": [".NET"],
     "note": "Coursework"
   },
   {
-    "title": "Data Communication Lab Reports",
-    "description": "Lab reports from the Data Communication course.",
+    "title": "Web Technologies — Spring 2025–2026",
+    "description": "Web-technology coursework repository. Detailed contents can be expanded as the repository is documented.",
+    "category": "coursework",
+    "repo": "https://github.com/Musfiq53062/WTechSpring_25-26",
+    "note": "Coursework"
+  },
+  {
+    "title": "Data Communication Laboratory Reports",
+    "description": "Laboratory report repository for Data Communication coursework.",
     "category": "coursework",
     "repo": "https://github.com/Musfiq53062/DATA-COM-LAB-REPORTS",
     "note": "Coursework"
