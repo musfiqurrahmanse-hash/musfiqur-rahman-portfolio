@@ -71,7 +71,7 @@ export const research: ResearchItem[] = [
     authorship: "First Author",
     venue: "12th IEEE International Conference on Sustainable Technology and Engineering (i-COSTE 2026), Cox's Bazar, Bangladesh — presented 2 November 2026",
     abstract: "Applies explainable machine learning to classify regional load-shedding severity in Bangladesh using electricity generation and supply-side constraints.",
-    code: "https://github.com/Musfiq53062/Load-Shedding-Severity-Classification",
+    code: "https://github.com/Musfiq53062/Regional-Load-Shedding-Severity-Classification-Using-Supply-Side-Constraints-in-Bangladesh",
   },
   {
     kind: "Publication",
