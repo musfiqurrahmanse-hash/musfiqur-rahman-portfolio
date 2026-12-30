@@ -1,65 +1,274 @@
 [
   {
     "title": "Regional Load-Shedding Severity Classification",
-    "description": "Explainable machine-learning project classifying regional load-shedding severity in Bangladesh using electricity supply-side constraints.",
+    "description": "Explainable ensemble machine learning categorizes regional electricity shortages using supply constraints, weather and temporal features.",
     "category": "ml",
     "repo": "https://github.com/Musfiq53062/Load-Shedding-Severity-Classification",
-    "tags": ["Python", "Machine Learning", "Classification", "Explainable AI"]
+    "tags": [
+      "Python",
+      "pandas",
+      "scikit-learn",
+      "LightGBM",
+      "XGBoost",
+      "Random Forest",
+      "SHAP"
+    ],
+    "note": "Research implementation · accepted & presented"
   },
   {
     "title": "PawSight — Few-Shot Canine Eye Disease Classification",
-    "description": "Research prototype using prototype learning on ResNet-18 embeddings for few-shot classification. Presented at the AIUB IRPC 2026 Grand Finale.",
+    "description": "A transfer-learning and prototype-based approach to classifying four canine eye conditions.",
     "category": "ml",
-    "note": "Research project; no public repository link supplied."
+    "repo": "https://github.com/Musfiq53062/Pawsight",
+    "tags": [
+      "Python",
+      "PyTorch",
+      "ResNet-18",
+      "Prototype learning",
+      "Cosine similarity",
+      "Grad-CAM"
+    ],
+    "note": "Team research prototype"
+  },
+  {
+    "title": "LifeOS — Private Workspace",
+    "description": "A privacy-conscious workspace for organizing tasks, research, academic records, career documents and personal workflows.",
+    "category": "software",
+    "repo": "https://github.com/Musfiq53062/LifeOs",
+    "liveDemo": "https://lifeos-musfiq53062.vercel.app/",
+    "tags": [
+      "JavaScript",
+      "HTML/CSS",
+      "Supabase",
+      "PostgreSQL",
+      "GitHub Actions",
+      "Playwright",
+      "Vercel"
+    ],
+    "note": "Implemented; public product overview"
+  },
+  {
+    "title": "Portfolio CMS and Résumé Builder",
+    "description": "A data-driven portfolio, owner CMS and résumé builder for managing verified academic and professional information.",
+    "category": "software",
+    "repo": "https://github.com/Musfiq53062/CMS",
+    "liveDemo": "https://cms-musfiq53062.vercel.app/",
+    "tags": [
+      "JavaScript",
+      "Supabase",
+      "PostgreSQL",
+      "REST",
+      "Vercel",
+      "HTML/CSS"
+    ],
+    "note": "Implemented; public site"
+  },
+  {
+    "title": "Car Rental Management System",
+    "description": "An independently rebuilt Java Swing car rental application with secure local account storage, date-based availability, reservation management and a separate interactive web simulation.",
+    "category": "software",
+    "repo": "https://github.com/Musfiq53062/Car-Rental-management",
+    "liveDemo": "https://musfiq53062.github.io/Car-Rental-management/",
+    "tags": [
+      "Java 21",
+      "Swing",
+      "OOP",
+      "PBKDF2",
+      "Local file persistence",
+      "JavaScript",
+      "HTML/CSS",
+      "GitHub Actions"
+    ],
+    "note": "Implemented desktop application · live browser companion"
   },
   {
     "title": "Pharmacy Management System",
-    "description": "C# and .NET software-development project.",
+    "description": "A role-based pharmacy management application for medicine inventory, user administration and point-of-sale workflows.",
     "category": "software",
     "repo": "https://github.com/Musfiq53062/Pharmacy_Management_System_CSharp",
-    "tags": ["C#", ".NET"]
-  },
-  {
-    "title": "Smart Door Lock Using Bitwise Authentication",
-    "description": "Digital logic design project involving bitwise PIN authentication, comparators, flip-flops, logic gates, and motion detection.",
-    "category": "software",
-    "repo": "https://github.com/Musfiq53062/SmartDoorLockUsingBitwiseAuthentication",
-    "tags": ["Digital Logic", "Comparators", "Flip-Flops"]
+    "tags": [
+      "C#",
+      ".NET Framework 4.7.2",
+      "Windows Forms",
+      "SQL Server",
+      "ADO.NET"
+    ],
+    "note": "Implemented coursework desktop application"
   },
   {
     "title": "E-Store — Web Technology Group Project",
-    "description": "Collaborative web-technology application developed as part of a student team.",
+    "description": "A PHP/MySQL e-commerce project supporting searchable products, cart workflows, orders and role-based administration.",
     "category": "software",
     "repo": "https://github.com/BorobhaiRion/Webtech-Group-4",
-    "tags": ["Web Development", "Team Project"]
+    "tags": [
+      "PHP",
+      "MySQL",
+      "JavaScript",
+      "AJAX",
+      "MVC-style organization"
+    ],
+    "note": "Implemented team coursework"
   },
   {
-    "title": "Profile / CMS Management System",
-    "description": "Content-management and profile-management software project; development status should be treated as ongoing.",
-    "category": "software",
-    "repo": "https://github.com/musfiqurrahmanse-hash/CMS",
-    "note": "Ongoing development"
+    "title": "Data Structures and Algorithms in C++",
+    "description": "A curated C++17 algorithm library with 25 topics covering data structures, sorting, graph traversals, dynamic programming and greedy methods.",
+    "category": "coursework",
+    "repo": "https://github.com/Musfiq53062/Data-Structures-and-Algorithms-Cpp",
+    "tags": [
+      "C++17",
+      "STL",
+      "RAII",
+      "OOP",
+      "GitHub Actions",
+      "AddressSanitizer",
+      "UndefinedBehaviorSanitizer"
+    ],
+    "note": "Implemented and tested coursework portfolio"
   },
   {
-    "title": ".NET Laboratory Projects",
-    "description": "Programming and application-development laboratory work using the .NET ecosystem.",
+    "title": "ASP.NET Core MVC — University Management",
+    "description": "MVC laboratory projects demonstrate model-view-controller structure, relational database connectivity and validation.",
     "category": "coursework",
     "repo": "https://github.com/Musfiq53062/dotnet_lab",
-    "tags": [".NET"],
-    "note": "Coursework"
+    "tags": [
+      "C#",
+      "ASP.NET Core MVC",
+      ".NET 9",
+      "Entity Framework Core",
+      "SQL Server",
+      "LINQ",
+      "Razor"
+    ],
+    "note": "Implemented coursework"
   },
   {
-    "title": "Web Technologies — Spring 2025–2026",
-    "description": "Web-technology coursework repository. Detailed contents can be expanded as the repository is documented.",
+    "title": "Bangla Hate Speech and Emotion Classification",
+    "description": "Quality-controlled Bangla text preprocessing and classification research with 15,519 final comments.",
+    "category": "ml",
+    "tags": [
+      "Python",
+      "pandas",
+      "NLP",
+      "Unicode normalization",
+      "Dataset curation"
+    ],
+    "note": "Team academic project"
+  },
+  {
+    "title": "3D Nature Scene — Dynamic Weather & Day–Night Cycle",
+    "description": "Interactive C++/OpenGL environment with native terrain, forest, water, six weather presets and dynamic lighting. The browser port is compiled directly from the original source.",
+    "category": "software",
+    "repo": "https://github.com/Musfiq53062/3D-Nature-Scene",
+    "liveDemo": "https://musfiq53062.github.io/3D-Nature-Scene/",
+    "tags": [
+      "C++17",
+      "OpenGL 3.3 Core",
+      "GLSL",
+      "GLFW",
+      "GLEW",
+      "GLM",
+      "CMake",
+      "Emscripten",
+      "WebAssembly",
+      "WebGL 2"
+    ],
+    "note": "Implemented group coursework · original-source WebAssembly demo"
+  },
+  {
+    "title": "OpenGL Rasterization Lab",
+    "description": "A computer graphics lab demonstrating DDA and all-octant midpoint line rasterization, an interactive 2D OpenGL renderer and a tested browser-based visualizer.",
+    "category": "coursework",
+    "repo": "https://github.com/Musfiq53062/OpenGL-Rasterization-Lab",
+    "liveDemo": "https://musfiq53062.github.io/OpenGL-Rasterization-Lab/",
+    "tags": [
+      "C++17",
+      "OpenGL",
+      "FreeGLUT",
+      "JavaScript",
+      "Canvas",
+      "GitHub Actions",
+      "GCC",
+      "Clang"
+    ],
+    "note": "Implemented desktop renderer and browser companion"
+  },
+  {
+    "title": "Smart Door Lock Using Bitwise Authentication",
+    "description": "A simulated logic-based authentication and motion-alert circuit with partial physical hardware verification.",
+    "category": "coursework",
+    "repo": "https://github.com/Musfiq53062/SmartDoorLockUsingBitwiseAuthentication",
+    "tags": [
+      "Digital logic",
+      "Multisim",
+      "Comparators",
+      "JK flip-flops",
+      "Logic gates"
+    ],
+    "note": "Digital logic design"
+  },
+  {
+    "title": "Library and Student Management Laboratories",
+    "description": "Practice applications for managing library records and student information with MySQL-backed forms.",
     "category": "coursework",
     "repo": "https://github.com/Musfiq53062/WTechSpring_25-26",
-    "note": "Coursework"
+    "tags": [
+      "PHP",
+      "MySQL/mysqli",
+      "JavaScript",
+      "AJAX",
+      "JSON",
+      "HTML/CSS"
+    ],
+    "note": "Completed web technology labs"
   },
   {
-    "title": "Data Communication Laboratory Reports",
-    "description": "Laboratory report repository for Data Communication coursework.",
+    "title": "Digital Communication and Signal Processing Laboratories",
+    "description": "MATLAB experiments and reports covering sampling, quantization, reconstruction and error analysis.",
     "category": "coursework",
     "repo": "https://github.com/Musfiq53062/DATA-COM-LAB-REPORTS",
-    "note": "Coursework"
+    "tags": [
+      "MATLAB",
+      "Signal processing",
+      "Sampling",
+      "Quantization",
+      "Butterworth filtering"
+    ],
+    "note": "Completed laboratory experiments"
+  },
+  {
+    "title": "VisionGuard-AI",
+    "description": "A planned visual-intelligence and edge-AI project; implementation not yet established.",
+    "category": "planned",
+    "repo": "https://github.com/Musfiq53062/VisionGuard-AI",
+    "tags": [
+      "Python (planned)",
+      "PyTorch (planned)",
+      "FastAPI (planned)"
+    ],
+    "note": "Planning only"
+  },
+  {
+    "title": "PredictIQ",
+    "description": "A planned predictive analytics and ML operations project; implementation not yet established.",
+    "category": "planned",
+    "repo": "https://github.com/Musfiq53062/PredictIQ",
+    "tags": [
+      "Java (planned)",
+      "Spring Boot (planned)",
+      "Python (planned)"
+    ],
+    "note": "Planning only"
+  },
+  {
+    "title": "Cognify-AI",
+    "description": "A planned knowledge and multi-agent research project; implementation not yet established.",
+    "category": "planned",
+    "repo": "https://github.com/Musfiq53062/Cognify-AI",
+    "tags": [
+      "C# (planned)",
+      ".NET (planned)",
+      "Python (planned)"
+    ],
+    "note": "Planning only"
   }
 ]

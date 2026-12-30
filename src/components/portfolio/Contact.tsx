@@ -29,8 +29,10 @@ export function ContactForm() {
       return;
     }
     setErrors({});
+    const subject = encodeURIComponent(`Portfolio inquiry from ${r.data.name}`);
+    const body = encodeURIComponent(`Name: ${r.data.name}\nEmail: ${r.data.email}\n\n${r.data.message}`);
+    window.location.href = `mailto:${profile.email}?subject=${subject}&body=${body}`;
     setDone(true);
-    e.currentTarget.reset();
   }
 
   return (
@@ -43,7 +45,6 @@ export function ContactForm() {
           {socials.map((s) => (
             <li key={s.label}>
               <ExtLink href={s.href}>{s.label}</ExtLink>
-              {s.placeholder && <span className="ml-2 text-xs text-muted-foreground">(link coming soon)</span>}
             </li>
           ))}
         </ul>
@@ -55,7 +56,7 @@ export function ContactForm() {
       </div>
       <Card className="md:col-span-3 hover:translate-y-0">
         <p className="mb-5 rounded-md bg-accent px-3 py-2 text-xs text-accent-foreground">
-          Front-end demo: this form validates input but does not send messages yet.
+          This form opens your email app with a draft; it never sends automatically.
         </p>
         <form onSubmit={onSubmit} noValidate className="space-y-4">
           {(["name", "email"] as const).map((k) => (
@@ -73,12 +74,12 @@ export function ContactForm() {
             {errors.message && <p id="message-err" className="mt-1 text-xs text-destructive">{errors.message}</p>}
           </div>
           <button type="submit" className="rounded-lg bg-primary px-5 py-2.5 text-sm font-medium text-primary-foreground transition hover:opacity-90">
-            Check message
+            Open email draft
           </button>
           <div role="status" aria-live="polite">
             {done && (
               <p className="text-sm text-teal">
-                Looks good! This demo can't deliver messages yet — please reach out via LinkedIn or GitHub.
+                Your email draft is prepared. If your email app did not open, use the email link or LinkedIn.
               </p>
             )}
           </div>

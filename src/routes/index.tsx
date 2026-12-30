@@ -1,24 +1,28 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useState } from "react";
-import { ArrowRight, Database, FileText, GraduationCap, Award, BriefcaseBusiness, Mail, Phone, MapPin } from "lucide-react";
+import { ArrowRight, Database, FileText, Download, GraduationCap, Award, BriefcaseBusiness, Mail, Phone, MapPin } from "lucide-react";
 import {
   profile, socials, interests, skills, projects, projectCategories, research,
   datasets, education, certifications, achievements, experience, type ProjectCategory,
 } from "@/content/portfolio";
 import { Header } from "@/components/portfolio/Header";
 import { ContactForm } from "@/components/portfolio/Contact";
-import { Section, Card, PlaceholderCard, Tag, ExtLink, Badge, Reveal } from "@/components/portfolio/ui";
+import { Section, Card, Tag, ExtLink, Badge, Reveal } from "@/components/portfolio/ui";
 
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Md. Musfiqur Rahman — AI/ML & Software Engineering" },
+      { title: "Md. Musfiqur Rahman | AI/ML Research & Software Engineering | AIUB" },
       { name: "description", content: "Portfolio of Md. Musfiqur Rahman, CSE undergraduate at AIUB. Research in machine learning, XAI, NLP and computer vision; projects in software development." },
       { property: "og:title", content: "Md. Musfiqur Rahman — Portfolio" },
       { property: "og:description", content: "Academic profile, research, datasets, software projects and achievements." },
       { property: "og:type", content: "website" },
+      { property: "og:url", content: "https://musfiqurrahmanse-hash.github.io/musfiqur-rahman-portfolio/" },
+      { property: "og:image", content: "https://musfiqurrahmanse-hash.github.io/musfiqur-rahman-portfolio/images/profile-photo.jpg" },
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "robots", content: "index,follow" },
     ],
+    links: [{ rel: "canonical", href: profile.portfolio }],
   }),
   component: Index,
 });
@@ -44,6 +48,7 @@ function Index() {
                 <a href="#projects" className="inline-flex items-center gap-2 rounded-lg bg-primary px-5 py-3 text-sm font-medium text-primary-foreground transition hover:opacity-90">
                   Explore Projects <ArrowRight className="h-4 w-4" aria-hidden />
                 </a>
+                <a href={`${import.meta.env.BASE_URL}${profile.cv}`} className="inline-flex items-center gap-2 rounded-lg border bg-card px-5 py-3 text-sm font-medium transition hover:border-primary/40" target="_blank" rel="noopener noreferrer"><Download className="h-4 w-4" aria-hidden /> View CV</a>
                 <a href="#contact" className="rounded-lg border bg-card px-5 py-3 text-sm font-medium transition hover:border-primary/40">Contact Me</a>
               </div>
               <div className="mt-7 flex flex-wrap gap-x-5 gap-y-2 text-sm text-muted-foreground">
@@ -131,7 +136,7 @@ function Index() {
           </div>
         </Section>
 
-        <Section id="research" eyebrow="04 — Research" title="Research & publications" intro="Conference presentations, manuscripts, and ongoing research. Publication status is stated for each item.">
+        <Section id="research" eyebrow="04 — Research" title="Research & publications" intro="Three accepted and presented conference papers. Proceedings publication is not claimed until independently verified.">
           <div className="grid gap-5 md:grid-cols-2">
             {research.map((item) => (
               <Card key={item.title}>
@@ -145,7 +150,7 @@ function Index() {
                 {item.authorship && <p className="mt-2 text-sm font-medium text-primary">{item.authorship}</p>}
                 {item.venue && <p className="mt-2 text-sm text-muted-foreground">{item.venue}</p>}
                 <p className="mt-3 text-sm text-muted-foreground">{item.abstract}</p>
-                {item.code && <div className="mt-5"><ExtLink href={item.code}>View research code</ExtLink></div>}
+                {(item.code || item.paperLink) && <div className="mt-5 flex flex-wrap gap-x-5 gap-y-2">{item.paperLink && <ExtLink href={item.paperLink}>AIUB research record</ExtLink>}{item.code && <ExtLink href={item.code}>View research code</ExtLink>}</div>}
               </Card>
             ))}
           </div>
@@ -155,7 +160,7 @@ function Index() {
               <Card key={dataset.title}>
                 <h4 className="font-display text-xl font-medium">{dataset.title}</h4>
                 <p className="mt-2 text-sm text-muted-foreground">{dataset.description}</p>
-                {dataset.link && <div className="mt-5"><ExtLink href={dataset.link}>View on Mendeley Data</ExtLink></div>}
+                {dataset.link && <div className="mt-5"><ExtLink href={dataset.link}>DOI: 10.17632/yp5y4thtfm.1</ExtLink></div>}
               </Card>
             ))}
           </div>

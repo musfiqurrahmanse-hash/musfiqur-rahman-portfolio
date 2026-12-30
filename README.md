@@ -62,7 +62,9 @@ Open the local URL printed in the terminal.
 
 Portfolio information is organized in the source content module:
 
-- `src/content/portfolio.ts` — profile details, social links, interests, skills, projects, research, datasets, education, certifications, and achievements.
+- `src/content/portfolio.ts` — profile and academic content.
+- `src/content/projects.json` — project cards, categories and verified links.
+- `public/images/profile-photo.jpg` and `public/documents/Md-Musfiqur-Rahman-CV.pdf` — approved portrait and CV.
 
 Update the relevant entries there when adding or editing content. Keep descriptions accurate and only include technologies, dates, credentials, and outcomes that can be verified.
 
@@ -89,9 +91,12 @@ src/
 
 ## Contact and profiles
 
+- [Primary portfolio](https://musfiq53062.github.io/Portfolio/)
+- [Current CV](https://musfiq53062.github.io/Portfolio/documents/Md-Musfiqur-Rahman-CV.pdf)
+
 - [GitHub](https://github.com/Musfiq53062)
 - [LinkedIn](https://www.linkedin.com/in/md-musfiqur-rahman-060623248/)
-- [ResearchGate](https://www.researchgate.net/profile/Md-Musfiqur-Rahman-12)
+- [ORCID](https://orcid.org/0009-0003-5287-8755)
 
 ## Maintenance notes
 

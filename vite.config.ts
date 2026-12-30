@@ -19,7 +19,8 @@ export default defineConfig({
       enabled: true,
       autoSubfolderIndex: true,
       autoStaticPathsDiscovery: true,
-      crawlLinks: true,
+      // Only the portfolio route needs prerendering; public PDF and image URLs are static assets.
+      crawlLinks: false,
       failOnError: true,
     },
   },
