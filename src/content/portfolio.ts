@@ -175,7 +175,7 @@ export const research: ResearchItem[] = [
     "year": "2026",
     "authorship": "Second author",
     "venue": "29th IEEE International Conference on Computer and Information Technology (ICCIT 2026) · Paper ID 1610 · 18–20 December 2026 · Long Beach Hotel, Cox’s Bazar · IEEE Bangladesh Section",
-    "abstract": "Compared ensemble and deep learning classifiers for five-class cyber-attack detection. XGBoost achieved a reported 99.09% macro-F1. Certificate of Presentation confirms the paper was presented. Authors (certificate order): Ahmed Asfaq, Rahman Md. Musfiqur, Afsar Khan Adib, Islam Md. Samiul, Hasan MD Mahadi. Proceedings citation and DOI have not been independently verified.",
+    "abstract": "Compared ensemble and deep learning classifiers for five-class cyber-attack detection. XGBoost achieved a reported 99.09% macro-F1. Certificate of Presentation confirms the paper was presented. Proceedings citation and DOI have not been independently verified.",
     "certificate": "https://raw.githubusercontent.com/Musfiq53062/Portfolio/main/public/assets/certificates/iccit-2026-paper-1610.jpg"
   },
   {
@@ -185,8 +185,22 @@ export const research: ResearchItem[] = [
     "year": "2026",
     "authorship": "Third author",
     "venue": "29th IEEE International Conference on Computer and Information Technology (ICCIT 2026) · Paper ID 2253 · 18–20 December 2026 · Long Beach Hotel, Cox’s Bazar · IEEE Bangladesh Section",
-    "abstract": "Compared ten classifiers with feature engineering and SHAP; Random Forest achieved a reported 98.38% accuracy and 97.37% F1. Certificate of Presentation confirms the paper was presented. Authors (certificate order): Ahmed Asfaq, Afsar Khan Adib, Rahman Md. Musfiqur, Ahnaf Raiyan, Islam Md. Samiul. Proceedings citation and DOI have not been independently verified.",
+    "abstract": "Compared ten classifiers with feature engineering and SHAP; Random Forest achieved a reported 98.38% accuracy and 97.37% F1. Certificate of Presentation confirms the paper was presented. Proceedings citation and DOI have not been independently verified.",
     "certificate": "https://raw.githubusercontent.com/Musfiq53062/Portfolio/main/public/assets/certificates/iccit-2026-paper-2253.jpg"
+  }
+];
+export const ongoingResearch: {title: string; status: string}[] = [
+  {
+    "title": "Reducing Defect Escapes in Multi-View Industrial Inspection Through Visibility Prediction and Selective Processing",
+    "status": "Implementation and experimental validation in progress."
+  },
+  {
+    "title": "Position-Sensitive Evidence Extraction for Long-Context Bangla Question Answering",
+    "status": "Manuscript under revision."
+  },
+  {
+    "title": "Gene Expression Prediction",
+    "status": "Research in progress."
   }
 ];
 export type Dataset = { title: string; description: string; link?: string };

@@ -3,7 +3,7 @@ import { useState } from "react";
 import { ArrowRight, Database, FileText, Download, GraduationCap, Award, BriefcaseBusiness, Mail, Phone, MapPin } from "lucide-react";
 import {
   profile, socials, interests, skills, projects, projectCategories, research,
-  datasets, education, certifications, achievements, experience, type ProjectCategory,
+  datasets, education, certifications, achievements, experience, ongoingResearch, type ProjectCategory,
 } from "@/content/portfolio";
 import { Header } from "@/components/portfolio/Header";
 import { ContactForm } from "@/components/portfolio/Contact";
@@ -13,7 +13,7 @@ function CertificatePreview({src,title}: {src:string; title:string}) {
   return <figure className="mt-5 overflow-hidden rounded-xl border bg-card">
     <a href={src} target="_blank" rel="noopener noreferrer" aria-label={`Open full-size certificate: ${title}`}>
       <img src={src} alt={`Certificate preview: ${title}`} className="max-h-72 w-full bg-white object-contain" loading="lazy" decoding="async" />
-      <figcaption className="p-3 text-sm text-primary">View full-size certificate ↗ · Public redacted preview</figcaption>
+      <figcaption className="p-3 text-sm text-primary">View full-size certificate ↗ · Full certificate</figcaption>
     </a>
   </figure>;
 }
@@ -161,6 +161,12 @@ function Index() {
                 {item.certificate && <CertificatePreview src={item.certificate} title={item.title} />}
                 {(item.code || item.paperLink) && <div className="mt-5 flex flex-wrap gap-x-5 gap-y-2">{item.paperLink && <ExtLink href={item.paperLink}>AIUB research record</ExtLink>}{item.code && <ExtLink href={item.code}>View research code</ExtLink>}</div>}
               </Card>
+            ))}
+          </div>
+          <h3 className="mt-16 text-2xl font-medium">Ongoing Research</h3>
+          <div className="mt-6 grid gap-5 md:grid-cols-2">
+            {ongoingResearch.map((item) => (
+              <Card key={item.title}><h4 className="text-xl font-medium">{item.title}</h4><p className="mt-2 text-sm text-muted-foreground">{item.status}</p></Card>
             ))}
           </div>
           <h3 className="mt-16 flex items-center gap-2 text-2xl font-medium"><Database className="h-5 w-5 text-teal" aria-hidden /> Research dataset</h3>
