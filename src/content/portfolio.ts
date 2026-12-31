@@ -230,6 +230,12 @@ export const achievements: Achievement[] = [
   {
     "title": "BUET NSysS 2026 — Poster accepted",
     "details": "PawSight few-shot canine eye disease classification prototype."
+  },
+  {
+    "title": "Certificate of Participation — Vision to Action: Responsible AI, Climate Tech, and Empowering the Next Generation",
+    "issuer": "AIUB Data Science Club (ADSC), Office of Student Affairs, AIUB",
+    "year": "20 December 2026",
+    "details": "Seminar attendance (Certificate of Participation)."
   }
 ];
 export type ExperienceItem = { role: string; organization: string; period: string; details: string[] };
