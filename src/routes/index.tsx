@@ -13,7 +13,7 @@ function CertificatePreview({src,title}: {src:string; title:string}) {
   return <figure className="mt-5 overflow-hidden rounded-xl border bg-card">
     <a href={src} target="_blank" rel="noopener noreferrer" aria-label={`Open full-size certificate: ${title}`}>
       <img src={src} alt={`Certificate preview: ${title}`} className="max-h-72 w-full bg-white object-contain" loading="lazy" decoding="async" />
-      <figcaption className="p-3 text-sm text-primary">View full-size certificate ↗ · Full certificate</figcaption>
+      <figcaption className="p-3 text-sm text-primary">View full-size certificate ↗ · {title.includes('Public copy') ? 'Privacy-safe public copy' : 'Full certificate'}</figcaption>
     </a>
   </figure>;
 }

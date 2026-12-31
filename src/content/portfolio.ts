@@ -166,7 +166,8 @@ export const research: ResearchItem[] = [
     "venue": "12th IEEE International Conference on Sustainable Technology and Engineering (i-COSTE 2026)",
     "abstract": "Classifies three levels of regional load shedding from electricity supply constraints and temporal features, compares machine-learning classifiers and applies SHAP explanations across nine regions. AIUB reports 92.24% accuracy and 0.7766 macro-F1 in the study experiment; the results are descriptive, not prospective forecasting.",
     "code": "https://github.com/Musfiq53062/Load-Shedding-Severity-Classification",
-    "paperLink": "https://vpc.aiub.edu/Files/student-research/Explainable_Machine_Learning_for_Regional_Load-Shedding_Severity_Classification_Using_Supply-Side_Co.html"
+    "paperLink": "https://vpc.aiub.edu/Files/student-research/Explainable_Machine_Learning_for_Regional_Load-Shedding_Severity_Classification_Using_Supply-Side_Co.html",
+    "certificate": "https://raw.githubusercontent.com/Musfiq53062/Portfolio/main/public/assets/certificates/icoste-2026-presentation.jpg"
   },
   {
     "kind": "Conference Presentation",
@@ -225,14 +226,14 @@ export const education: Education[] = [
     "degree": "Higher Secondary Certificate (Science) | GPA 5.00/5.00",
     "period": "2021",
     "details": "Dhaka, Bangladesh",
-    "certificates": [{"src":"https://raw.githubusercontent.com/Musfiq53062/Portfolio/main/public/assets/certificates/hsc-certificate-2021.jpg","title":"Higher Secondary Certificate · Dhaka Board · 2021"}]
+    "certificates": [{"src":"https://raw.githubusercontent.com/Musfiq53062/Portfolio/main/public/assets/certificates/hsc-certificate-2021.jpg?v=privacy-grey-20261231","title":"Higher Secondary Certificate · Dhaka Board · 2021 · Public copy — sensitive personal information redacted"}]
   },
   {
     "institution": "Patuakhali Government Jubilee High School",
     "degree": "Secondary School Certificate (Science) | GPA 5.00/5.00",
     "period": "2019",
     "details": "Patuakhali, Bangladesh",
-    "certificates": [{"src":"https://raw.githubusercontent.com/Musfiq53062/Portfolio/main/public/assets/certificates/ssc-certificate-2019.jpg","title":"Secondary School Certificate · Barisal Board · 2019"},{"src":"https://raw.githubusercontent.com/Musfiq53062/Portfolio/main/public/assets/certificates/ssc-transcript-2019.jpg","title":"SSC Academic Transcript · Barisal Board · 2019"}]
+    "certificates": [{"src":"https://raw.githubusercontent.com/Musfiq53062/Portfolio/main/public/assets/certificates/ssc-certificate-2019.jpg?v=privacy-grey-20261231","title":"Secondary School Certificate · Barisal Board · 2019 · Public copy — sensitive personal information redacted"},{"src":"https://raw.githubusercontent.com/Musfiq53062/Portfolio/main/public/assets/certificates/ssc-transcript-2019.jpg?v=privacy-grey-20261231","title":"SSC Academic Transcript · Barisal Board · 2019 · Public copy — sensitive personal information redacted"}]
   }
 ];
 export type Achievement = { title: string; issuer?: string; year?: string; details?: string; link?: string; certificate?: string };
