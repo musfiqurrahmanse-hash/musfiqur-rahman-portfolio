@@ -174,17 +174,17 @@ export const research: ResearchItem[] = [
     "status": "Accepted & Presented",
     "year": "2026",
     "authorship": "Second author",
-    "venue": "ICCIT 2026",
-    "abstract": "Compared ensemble and deep learning classifiers for five-class cyber-attack detection. XGBoost achieved a reported 99.09% macro-F1. Proceedings citation and DOI have not been independently verified."
+    "venue": "29th IEEE International Conference on Computer and Information Technology (ICCIT 2026) · Paper ID 1610 · 18–20 December 2026 · Long Beach Hotel, Cox’s Bazar · IEEE Bangladesh Section",
+    "abstract": "Compared ensemble and deep learning classifiers for five-class cyber-attack detection. XGBoost achieved a reported 99.09% macro-F1. Certificate of Presentation confirms the paper was presented. Authors (certificate order): Ahmed Asfaq, Rahman Md. Musfiqur, Afsar Khan Adib, Islam Md. Samiul, Hasan MD Mahadi. Proceedings citation and DOI have not been independently verified."
   },
   {
     "kind": "Conference Presentation",
-    "title": "Binary Detection of National Load-Shedding Events in Bangladesh Using Subnational Electricity Demand–Supply Indicators",
+    "title": "Binary Detection of National Load-Shedding Events in Bangladesh Using Subnational Electricity Demand-Supply Indicators",
     "status": "Accepted & Presented",
     "year": "2026",
     "authorship": "Third author",
-    "venue": "ICCIT 2026",
-    "abstract": "Compared ten classifiers with feature engineering and SHAP; Random Forest achieved a reported 98.38% accuracy and 97.37% F1. Proceedings citation and DOI have not been independently verified."
+    "venue": "29th IEEE International Conference on Computer and Information Technology (ICCIT 2026) · Paper ID 2253 · 18–20 December 2026 · Long Beach Hotel, Cox’s Bazar · IEEE Bangladesh Section",
+    "abstract": "Compared ten classifiers with feature engineering and SHAP; Random Forest achieved a reported 98.38% accuracy and 97.37% F1. Certificate of Presentation confirms the paper was presented. Authors (certificate order): Ahmed Asfaq, Afsar Khan Adib, Rahman Md. Musfiqur, Ahnaf Raiyan, Islam Md. Samiul. Proceedings citation and DOI have not been independently verified."
   }
 ];
 export type Dataset = { title: string; description: string; link?: string };
@@ -236,6 +236,12 @@ export const achievements: Achievement[] = [
     "issuer": "AIUB Data Science Club (ADSC), Office of Student Affairs, AIUB",
     "year": "20 December 2026",
     "details": "Seminar attendance (Certificate of Participation)."
+  },
+  {
+    "title": "Certificate of Appreciation — AIUB Sustainable Futures 2026 (“Be The Change”)",
+    "issuer": "American International University-Bangladesh (AIUB), AIUB-IQAC",
+    "year": "2026",
+    "details": "Poster competition participation; recognized for creating and presenting a poster communicating sustainability ideas."
   }
 ];
 export type ExperienceItem = { role: string; organization: string; period: string; details: string[] };
