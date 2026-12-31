@@ -9,6 +9,14 @@ import { Header } from "@/components/portfolio/Header";
 import { ContactForm } from "@/components/portfolio/Contact";
 import { Section, Card, Tag, ExtLink, Badge, Reveal } from "@/components/portfolio/ui";
 
+function CertificatePreview({src,title}: {src:string; title:string}) {
+  return <figure className="mt-5 overflow-hidden rounded-xl border bg-card">
+    <a href={src} target="_blank" rel="noopener noreferrer" aria-label={`Open full-size certificate: ${title}`}>
+      <img src={src} alt={`Certificate preview: ${title}`} className="max-h-72 w-full bg-white object-contain" loading="lazy" decoding="async" />
+      <figcaption className="p-3 text-sm text-primary">View full-size certificate ↗ · Public redacted preview</figcaption>
+    </a>
+  </figure>;
+}
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
@@ -150,6 +158,7 @@ function Index() {
                 {item.authorship && <p className="mt-2 text-sm font-medium text-primary">{item.authorship}</p>}
                 {item.venue && <p className="mt-2 text-sm text-muted-foreground">{item.venue}</p>}
                 <p className="mt-3 text-sm text-muted-foreground">{item.abstract}</p>
+                {item.certificate && <CertificatePreview src={item.certificate} title={item.title} />}
                 {(item.code || item.paperLink) && <div className="mt-5 flex flex-wrap gap-x-5 gap-y-2">{item.paperLink && <ExtLink href={item.paperLink}>AIUB research record</ExtLink>}{item.code && <ExtLink href={item.code}>View research code</ExtLink>}</div>}
               </Card>
             ))}
@@ -201,6 +210,7 @@ function Index() {
                 {item.issuer && <p className="mt-2 text-sm text-muted-foreground">{item.issuer}</p>}
                 {item.year && <p className="mt-1 text-sm text-muted-foreground">{item.year}</p>}
                 {item.details && <p className="mt-2 text-sm text-muted-foreground">{item.details}</p>}
+                {item.certificate && <CertificatePreview src={item.certificate} title={item.title} />}
               </Card>
             ))}
           </div>

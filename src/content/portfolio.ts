@@ -155,7 +155,7 @@ export type Project = { title: string; description: string; category: ProjectCat
 export const projects: Project[] = projectData as Project[];
 export type ResearchStatus = "Accepted & Presented" | "Accepted" | "Under Review" | "In Progress" | "Ongoing";
 export type ResearchKind = "Publication" | "Ongoing Research" | "Conference Presentation";
-export type ResearchItem = { kind: ResearchKind; title: string; status: ResearchStatus; year?: string; authorship?: string; abstract: string; venue?: string; paperLink?: string; code?: string };
+export type ResearchItem = { kind: ResearchKind; title: string; status: ResearchStatus; year?: string; authorship?: string; abstract: string; venue?: string; paperLink?: string; code?: string; certificate?: string };
 export const research: ResearchItem[] = [
   {
     "kind": "Conference Presentation",
@@ -175,7 +175,8 @@ export const research: ResearchItem[] = [
     "year": "2026",
     "authorship": "Second author",
     "venue": "29th IEEE International Conference on Computer and Information Technology (ICCIT 2026) · Paper ID 1610 · 18–20 December 2026 · Long Beach Hotel, Cox’s Bazar · IEEE Bangladesh Section",
-    "abstract": "Compared ensemble and deep learning classifiers for five-class cyber-attack detection. XGBoost achieved a reported 99.09% macro-F1. Certificate of Presentation confirms the paper was presented. Authors (certificate order): Ahmed Asfaq, Rahman Md. Musfiqur, Afsar Khan Adib, Islam Md. Samiul, Hasan MD Mahadi. Proceedings citation and DOI have not been independently verified."
+    "abstract": "Compared ensemble and deep learning classifiers for five-class cyber-attack detection. XGBoost achieved a reported 99.09% macro-F1. Certificate of Presentation confirms the paper was presented. Authors (certificate order): Ahmed Asfaq, Rahman Md. Musfiqur, Afsar Khan Adib, Islam Md. Samiul, Hasan MD Mahadi. Proceedings citation and DOI have not been independently verified.",
+    "certificate": "https://raw.githubusercontent.com/Musfiq53062/Portfolio/main/public/assets/certificates/iccit-2026-paper-1610.jpg"
   },
   {
     "kind": "Conference Presentation",
@@ -184,7 +185,8 @@ export const research: ResearchItem[] = [
     "year": "2026",
     "authorship": "Third author",
     "venue": "29th IEEE International Conference on Computer and Information Technology (ICCIT 2026) · Paper ID 2253 · 18–20 December 2026 · Long Beach Hotel, Cox’s Bazar · IEEE Bangladesh Section",
-    "abstract": "Compared ten classifiers with feature engineering and SHAP; Random Forest achieved a reported 98.38% accuracy and 97.37% F1. Certificate of Presentation confirms the paper was presented. Authors (certificate order): Ahmed Asfaq, Afsar Khan Adib, Rahman Md. Musfiqur, Ahnaf Raiyan, Islam Md. Samiul. Proceedings citation and DOI have not been independently verified."
+    "abstract": "Compared ten classifiers with feature engineering and SHAP; Random Forest achieved a reported 98.38% accuracy and 97.37% F1. Certificate of Presentation confirms the paper was presented. Authors (certificate order): Ahmed Asfaq, Afsar Khan Adib, Rahman Md. Musfiqur, Ahnaf Raiyan, Islam Md. Samiul. Proceedings citation and DOI have not been independently verified.",
+    "certificate": "https://raw.githubusercontent.com/Musfiq53062/Portfolio/main/public/assets/certificates/iccit-2026-paper-2253.jpg"
   }
 ];
 export type Dataset = { title: string; description: string; link?: string };
@@ -216,7 +218,7 @@ export const education: Education[] = [
     "details": "Patuakhali, Bangladesh"
   }
 ];
-export type Achievement = { title: string; issuer?: string; year?: string; details?: string; link?: string };
+export type Achievement = { title: string; issuer?: string; year?: string; details?: string; link?: string; certificate?: string };
 export const certifications: Achievement[] = [{title:"HackerRank SQL (Basic)", issuer:"HackerRank", year:"2025", details:"Issued March 2025."}];
 export const achievements: Achievement[] = [
   {
@@ -235,13 +237,15 @@ export const achievements: Achievement[] = [
     "title": "Certificate of Participation — Vision to Action: Responsible AI, Climate Tech, and Empowering the Next Generation",
     "issuer": "AIUB Data Science Club (ADSC), Office of Student Affairs, AIUB",
     "year": "20 December 2026",
-    "details": "Seminar attendance (Certificate of Participation)."
+    "details": "Seminar attendance (Certificate of Participation).",
+    "certificate": "https://raw.githubusercontent.com/Musfiq53062/Portfolio/main/public/assets/certificates/adsc-responsible-ai-2026.jpg"
   },
   {
     "title": "Certificate of Appreciation — AIUB Sustainable Futures 2026 (“Be The Change”)",
     "issuer": "American International University-Bangladesh (AIUB), AIUB-IQAC",
     "year": "2026",
-    "details": "Poster competition participation; recognized for creating and presenting a poster communicating sustainability ideas."
+    "details": "Poster competition participation; recognized for creating and presenting a poster communicating sustainability ideas.",
+    "certificate": "https://raw.githubusercontent.com/Musfiq53062/Portfolio/main/public/assets/certificates/aiub-sustainable-futures-2026.jpg"
   }
 ];
 export type ExperienceItem = { role: string; organization: string; period: string; details: string[] };
