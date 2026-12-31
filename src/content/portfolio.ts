@@ -211,25 +211,28 @@ export const datasets: Dataset[] = [
     "link": "https://doi.org/10.17632/yp5y4thtfm.1"
   }
 ];
-export type Education = { institution: string; degree: string; period: string; details?: string };
+export type Education = { institution: string; degree: string; period: string; details?: string; certificates?: {src: string; title: string}[] };
 export const education: Education[] = [
   {
     "institution": "American International University–Bangladesh (AIUB)",
     "degree": "B.Sc. in Computer Science and Engineering | CGPA 3.93/4.00",
     "period": "2023–2027 (Expected)",
-    "details": "Dhaka, Bangladesh"
+    "details": "Dhaka, Bangladesh",
+    "certificates": [{"src":"https://raw.githubusercontent.com/Musfiq53062/Portfolio/main/public/assets/certificates/aiub-deans-list-2025.jpg","title":"AIUB Dean's List Honors · Fall 2024–25 · GPA 3.96 · Issued 26 June 2025"}]
   },
   {
     "institution": "Dhaka Residential Model College",
     "degree": "Higher Secondary Certificate (Science) | GPA 5.00/5.00",
     "period": "2021",
-    "details": "Dhaka, Bangladesh"
+    "details": "Dhaka, Bangladesh",
+    "certificates": [{"src":"https://raw.githubusercontent.com/Musfiq53062/Portfolio/main/public/assets/certificates/hsc-certificate-2021.jpg","title":"Higher Secondary Certificate · Dhaka Board · 2021"}]
   },
   {
     "institution": "Patuakhali Government Jubilee High School",
     "degree": "Secondary School Certificate (Science) | GPA 5.00/5.00",
     "period": "2019",
-    "details": "Patuakhali, Bangladesh"
+    "details": "Patuakhali, Bangladesh",
+    "certificates": [{"src":"https://raw.githubusercontent.com/Musfiq53062/Portfolio/main/public/assets/certificates/ssc-certificate-2019.jpg","title":"Secondary School Certificate · Barisal Board · 2019"},{"src":"https://raw.githubusercontent.com/Musfiq53062/Portfolio/main/public/assets/certificates/ssc-transcript-2019.jpg","title":"SSC Academic Transcript · Barisal Board · 2019"}]
   }
 ];
 export type Achievement = { title: string; issuer?: string; year?: string; details?: string; link?: string; certificate?: string };
@@ -241,7 +244,9 @@ export const achievements: Achievement[] = [
   },
   {
     "title": "AIUB IRPC 2026 Grand Finale — Top 30",
-    "details": "PawSight team selected among 30 of 156 submissions."
+    "details": "PawSight team selected among 30 of 156 submissions. Certificate of Participation · AIUB Research and Development Club · 26 November 2026.",
+    "certificate": "https://raw.githubusercontent.com/Musfiq53062/Portfolio/main/public/assets/certificates/aiub-irpc-2026.jpg",
+    "link": "https://www.aiub.edu/aiub-research-and-development-club-interdisciplinary-research-poster-competition-2026-"
   },
   {
     "title": "BUET NSysS 2026 — Poster accepted",

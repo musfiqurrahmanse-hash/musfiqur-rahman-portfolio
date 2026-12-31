@@ -205,6 +205,7 @@ function Index() {
                   <h3 className="text-xl font-medium">{item.institution}</h3>
                   <p className="mt-1">{item.degree}</p>
                   <p className="mt-1 text-sm text-muted-foreground">{item.period} · {item.details}</p>
+                  {item.certificates?.map(c => <CertificatePreview key={c.src} src={c.src} title={c.title} />)}
                 </div>
               </Card>
             ))}
@@ -217,6 +218,7 @@ function Index() {
                 {item.year && <p className="mt-1 text-sm text-muted-foreground">{item.year}</p>}
                 {item.details && <p className="mt-2 text-sm text-muted-foreground">{item.details}</p>}
                 {item.certificate && <CertificatePreview src={item.certificate} title={item.title} />}
+                {item.link && <div className="mt-3"><ExtLink href={item.link}>Official event record</ExtLink></div>}
               </Card>
             ))}
           </div>
