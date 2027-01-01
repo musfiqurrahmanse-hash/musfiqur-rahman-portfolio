@@ -271,14 +271,6 @@ export const achievements: Achievement[] = [
 export type ExperienceItem = { role: string; organization: string; period: string; details: string[] };
 export const experience: ExperienceItem[] = [
   {
-    "role": "University Course Tutor & Peer Mentor (Part-Time)",
-    "organization": "Self-employed",
-    "period": "Nov 2023–Dec 2026",
-    "details": [
-      "Supported university students in programming, computer science and mathematics through paid and informal peer tutoring, structured explanations and worked examples."
-    ]
-  },
-  {
     "role": "Private Home Tutor (Part-Time)",
     "organization": "Self-employed",
     "period": "Oct 2022–Nov 2024",

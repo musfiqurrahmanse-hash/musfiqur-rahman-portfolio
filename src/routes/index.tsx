@@ -181,7 +181,7 @@ function Index() {
           </div>
         </Section>
 
-        <Section id="experience" eyebrow="05 — Experience" title="Teaching & mentoring" muted>
+        <Section id="experience" eyebrow="05 — Experience" title="Teaching experience" muted>
           <div className="grid gap-5 md:grid-cols-2">
             {experience.map((item) => (
               <Card key={item.role}>

@@ -17,6 +17,7 @@ describe("Portfolio content", () => {
     expect(projects.filter(project => project.category === "planned")).toHaveLength(3);
     expect(projects.filter(project => project.category === "planned").every(project => project.note === "Planning only")).toBe(true);
     expect(education[0].period).toContain("Expected");
-    expect(experience.map(item => item.period)).toEqual(["Nov 2023–Dec 2026", "Oct 2022–Nov 2024"]);
+    expect(experience.map(item => item.role)).toEqual(["Private Home Tutor (Part-Time)"]);
+    expect(experience.map(item => item.period)).toEqual(["Oct 2022–Nov 2024"]);
   });
 });
