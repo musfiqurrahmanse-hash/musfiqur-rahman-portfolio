@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { datasets, education, experience, profile, projects, research, socials } from "@/content/portfolio";
+import { datasets, education, experience, profile, projectCategories, projects, research, socials } from "@/content/portfolio";
 describe("Portfolio content", () => {
   it("uses the primary portfolio, current portrait and CV", () => {
     expect(profile.portfolio).toBe("https://musfiq53062.github.io/Portfolio/");
@@ -13,9 +13,9 @@ describe("Portfolio content", () => {
     expect(research.map(item => item.authorship)).toEqual(["First author · presenter", "Second author", "Third author"]);
     expect(datasets[0].link).toBe("https://doi.org/10.17632/yp5y4thtfm.1");
   });
-  it("distinguishes planned work and retains verified education and tutoring", () => {
-    expect(projects.filter(project => project.category === "planned")).toHaveLength(3);
-    expect(projects.filter(project => project.category === "planned").every(project => project.note === "Planning only")).toBe(true);
+  it("excludes planning entries and retains verified education and tutoring", () => {
+    expect(projects.filter(project => project.category === "planned")).toHaveLength(0);
+    expect(projectCategories.some(category => category.id === "planned")).toBe(false);
     expect(education[0].period).toContain("Expected");
     expect(experience.map(item => item.role)).toEqual(["Private Home Tutor (Part-Time)"]);
     expect(experience.map(item => item.period)).toEqual(["Oct 2022–Nov 2024"]);

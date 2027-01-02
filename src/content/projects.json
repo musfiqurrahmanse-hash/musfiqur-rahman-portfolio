@@ -234,41 +234,5 @@
       "Butterworth filtering"
     ],
     "note": "Completed laboratory experiments"
-  },
-  {
-    "title": "VisionGuard-AI",
-    "description": "A planned visual-intelligence and edge-AI project; implementation not yet established.",
-    "category": "planned",
-    "repo": "https://github.com/Musfiq53062/VisionGuard-AI",
-    "tags": [
-      "Python (planned)",
-      "PyTorch (planned)",
-      "FastAPI (planned)"
-    ],
-    "note": "Planning only"
-  },
-  {
-    "title": "PredictIQ",
-    "description": "A planned predictive analytics and ML operations project; implementation not yet established.",
-    "category": "planned",
-    "repo": "https://github.com/Musfiq53062/PredictIQ",
-    "tags": [
-      "Java (planned)",
-      "Spring Boot (planned)",
-      "Python (planned)"
-    ],
-    "note": "Planning only"
-  },
-  {
-    "title": "Cognify-AI",
-    "description": "A planned knowledge and multi-agent research project; implementation not yet established.",
-    "category": "planned",
-    "repo": "https://github.com/Musfiq53062/Cognify-AI",
-    "tags": [
-      "C# (planned)",
-      ".NET (planned)",
-      "Python (planned)"
-    ],
-    "note": "Planning only"
   }
 ]

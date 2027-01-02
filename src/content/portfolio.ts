@@ -149,7 +149,7 @@ export const skills: SkillGroup[] = [
 ];
 export type ProjectCategory = "ml" | "software" | "coursework" | "planned";
 export const projectCategories: { id: "all" | ProjectCategory; label: string }[] = [
- { id: "all", label: "All Projects" }, { id: "ml", label: "AI / ML & Research" }, { id: "software", label: "Software Development" }, { id: "coursework", label: "Coursework" }, { id: "planned", label: "Planned" },
+ { id: "all", label: "All Projects" }, { id: "ml", label: "AI / ML & Research" }, { id: "software", label: "Software Development" }, { id: "coursework", label: "Coursework" },
 ];
 export type Project = { title: string; description: string; category: ProjectCategory; repo?: string; liveDemo?: string; image?: string; gallery?: string[]; tags?: string[]; note?: string };
 export const projects: Project[] = projectData as Project[];
